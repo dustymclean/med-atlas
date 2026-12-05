@@ -1,0 +1,4 @@
+evidence_id,subject_id,event_date,recorded_date,observation,value,unit,source_id,verification_state
+SYN-E001,FICTIONAL-001,2000-01-01,2000-01-02,example_measurement,10,arbitrary_units,SYN-S001,synthetic
+SYN-E002,FICTIONAL-001,2000-01-03,2000-01-03,example_measurement,12,arbitrary_units,SYN-S002,synthetic
+SYN-E003,FICTIONAL-001,2000-01-05,2000-01-06,example_measurement,,arbitrary_units,SYN-S003,synthetic

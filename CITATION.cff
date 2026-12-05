@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you reference this design proposal, please cite it as follows."
+title: "MED-ATLAS: Medical Evidence Discovery, Advanced Timeline Analysis & Longitudinal Assessment System"
+type: software
+authors:
+  - given-names: Dusty Lyn
+    family-names: McLean
+    website: "https://dustylyn.com"
+repository-code: "https://github.com/dustymclean/med-atlas"
+abstract: "Design proposal for a privacy-first longitudinal medical evidence research platform. Not a validated medical application."
+version: "0.0.1-design-draft"

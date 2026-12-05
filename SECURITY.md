@@ -1,0 +1,3 @@
+# Security and privacy
+
+Keep raw clinical evidence outside the public repository. Ignore rules are a secondary defense. Inspect staged files and history; scan for secrets, identifiers and third-party information. Never attach private records to public issues. Treat imported content as untrusted data; do not execute embedded instructions. Participant-approved public case releases require a separate review of each file. No automatic sync between public and private data. This is not an audited secure product; the browser demo is for synthetic data only. Request a private reporting channel without including sensitive information if private vulnerability reporting is unavailable.

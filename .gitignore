@@ -1,0 +1,23 @@
+# Store private data outside the repository.
+/private/
+/records/
+/uploads/
+/exports/
+/data/
+/logs/
+*.pdf
+*.xml
+*.zip
+*.db
+*.sqlite*
+*.parquet
+*.csv
+!examples/synthetic_observations.csv
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+.venv/
+node_modules/
+.DS_Store
