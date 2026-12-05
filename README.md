@@ -6,13 +6,18 @@ Founder and project initiator: **Dusty Lyn McLean** — [dustylyn.com](https://d
 
 A participant-led research initiative investigating complex chronic illness through longitudinal medical evidence integration, computational phenotyping and clinician-reviewed hypothesis generation.
 
-**Status: research design / pre-alpha.** Not a validated diagnostic application. Planned website: https://health.mynode.us.com (not deployed yet).
+**Status: research design / pre-alpha, with a limited runnable browser demonstration.** Not a validated diagnostic application. Planned website: https://health.mynode.us.com (not deployed yet).
+
+## Try the demonstration
+Open `index.html` via a local static server (`python3 -m http.server 8000`), then visit `http://localhost:8000`. See [demo instructions and limitations](docs/DEMO.md). The demonstration supports fictional CSV evidence, exact-row duplicate removal, date ordering, search, provenance IDs and basic trend plots. Do not enter actual medical records. The full 45-engine research platform is not yet implemented.
 
 ## Explore the research
 - [Scientific protocol](docs/SCIENTIFIC_PROTOCOL.md)
 - [Plain-English overview](docs/PLAIN_ENGLISH.md)
 - [Case study and evidence release plan](docs/CASE_STUDY.md)
 - [Architecture](docs/ARCHITECTURE.md)
+- [45-engine registry](docs/ENGINE_REGISTRY.md)
+- [12 research workers](docs/RESEARCH_WORKERS.md)
 - [Development roadmap](docs/ROADMAP.md)
 - [Research safety](docs/RESEARCH_SAFETY.md)
 - [Contributing](CONTRIBUTING.md)
